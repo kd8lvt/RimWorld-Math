@@ -5,8 +5,9 @@
 	<supportedVersions>
 		<li>1.4</li>
 		<li>1.5</li>
+		<li>1.6</li>
 	</supportedVersions>
-	<packageId>CrunchyDuck.Math</packageId>
+	<packageId>crunchyduck.math</packageId>
 	<description>Hey guys!
 I've loved this mod since I found it, and was pretty bummed to hear that CrunchyDuck was no longer part of the RimWorld modding scene.
 So, I decided to pick up where they left off and continue support for [b]Math![/b]
