@@ -74,7 +74,8 @@ namespace CrunchyDuck.Math {
 			listingStandard.Begin(inRect);
 			try
 			{
-				listingStandard.Label("Bill input area expansion: " + settings.textInputAreaBonus.ToString(), tooltip: "How much the text field for bill input is expanded. A larger field makes it easier to have larger equations.");
+				TaggedString textInputLabel = "Bill input area expansion: " + settings.textInputAreaBonus.ToString();
+				listingStandard.Label(textInputLabel, tooltip: "How much the text field for bill input is expanded. A larger field makes it easier to have larger equations.");
 				settings.textInputAreaBonus = listingStandard.Slider(settings.textInputAreaBonus, 0f, 600f);
 				listingStandard.CheckboxLabeled("Extended Logging: ", ref settings.extlogging, tooltip: "Unless you were asked to enable this, you probably don't want it.");
 			}
