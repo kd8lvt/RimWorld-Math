@@ -91,11 +91,21 @@ New in 1.4.3:
 	</CD.M.updates.1.4.3>
 	
 	<!-- Info card -->
-	<CD.M.infocard.introduction.description>This menu provides a reference for the Math! mod, its functions and variables, and some examples of what you can do with them.
-	
-Each tab covers a different usage of Math!. This tab covers fundamental or general information.
+	<CD.M.infocard.basic>Basic</CD.M.infocard.basic>
+	<CD.M.infocard.statdefs>Stat defs</CD.M.infocard.statdefs>
+	<CD.M.infocard.introduction.description>This menu is the built-in handbook for Math!.
+
+Start with the quick-start steps below if you are new, then use the examples and the other tabs as reference when you want to build more specific equations.
 
 Click on a row to get an explanation.</CD.M.infocard.introduction.description>
+
+	<!-- Info card quick start -->
+	<CD.M.infocard.basic.quick_start.open_bill>Open a bill</CD.M.infocard.basic.quick_start.open_bill>
+	<CD.M.infocard.basic.quick_start.open_bill.description>Open any production bill, then click the rainbow info button in the Math! panel. That window is your main reference while writing equations.</CD.M.infocard.basic.quick_start.open_bill.description>
+	<CD.M.infocard.basic.quick_start.pick_counter>Pick one counter first</CD.M.infocard.basic.quick_start.pick_counter>
+	<CD.M.infocard.basic.quick_start.pick_counter.description>Begin with one simple target before combining terms. Good starters are "colonists" for pawn counts, "c.meals" for a category count, or "prefab.kibble.nutrition" for a single stat lookup.</CD.M.infocard.basic.quick_start.pick_counter.description>
+	<CD.M.infocard.basic.quick_start.reuse_examples>Reuse the examples</CD.M.infocard.basic.quick_start.reuse_examples>
+	<CD.M.infocard.basic.quick_start.reuse_examples.description>Copy an example from this window into the bill field, then swap the item, category, or stat you care about. Editing a working example is usually faster than writing a new equation from scratch.</CD.M.infocard.basic.quick_start.reuse_examples.description>
 
 	<!-- Info card tutorials -->
 	<CD.M.infocard.basic.tutorials.variable_names>Variable names</CD.M.infocard.basic.tutorials.variable_names>
@@ -137,7 +147,7 @@ A variable should be named the same way parameters are - lowercase, no . or " in
 	
 This is done so you can make one-time calculations in the field, like colonists * 3, without the bill running forever.</CD.M.infocard.basic.tutorials.doXTimes.description>
 	<CD.M.infocard.basic.tutorials.stacks>Counting Stacks</CD.M.infocard.basic.tutorials.stacks>
-	<CD.M.tutorial.basic.tutorials.stacks.description>You can also search for the count of Things in terms of stacks by adding ".stacks". This is only applicable to searching for Things.</CD.M.tutorial.basic.tutorials.stacks.description>
+	<CD.M.infocard.basic.tutorials.stacks.description>You can also search for the count of Things in terms of stacks by adding ".stacks". This is only applicable to searching for Things.</CD.M.infocard.basic.tutorials.stacks.description>
 
 
 	<CD.M.infocard.basic.examples.pawns>"colonists" * 2</CD.M.infocard.basic.examples.pawns>

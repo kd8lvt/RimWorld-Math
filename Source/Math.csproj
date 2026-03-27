@@ -38,6 +38,13 @@
     <LangVersion>7.3</LangVersion>
     <ErrorReport>prompt</ErrorReport>
   </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == '1.6|AnyCPU'">
+    <OutputPath>..\v1.6\Assemblies\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;v1_6</DefineConstants>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Krafs.Publicizer">
       <Version>2.2.1</Version>
@@ -73,6 +80,7 @@
     <Compile Include="Dialogs\Dialog_VariableList.cs" />
     <Compile Include="ExceptionIdentifier.cs" />
     <Compile Include="GUIExtensions.cs" />
+    <Compile Include="InfoCardDefs.cs" />
     <Compile Include="MathFilters\CategoryFilter.cs" />
     <Compile Include="MathFilters\CompositableLoadoutTagsFilter.cs" />
     <Compile Include="MathFilters\MathFilter.cs" />
